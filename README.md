@@ -20,6 +20,9 @@
 ### 2. Choose Variables and enter the required link lengths and input angle.
 ### 3. Click Play to start the simulation and watch the mechanism move.
 ### 4. Review the position, velocity, and acceleration diagrams, and note the results.
+.
+
+.
 <img width="982" height="375" alt="image" src="https://github.com/user-attachments/assets/143859cc-be66-4584-8e92-21677dbc69cd" />
 
 <img width="980" height="397" alt="image" src="https://github.com/user-attachments/assets/358f65f6-383c-4c96-b081-a26f79ea8623" />
