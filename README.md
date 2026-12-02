@@ -21,9 +21,12 @@
 ### 3. Click Play to start the simulation and watch the mechanism move.
 ### 4. Review the position, velocity, and acceleration diagrams, and note the results.
 .
+
+
 .
 
 .
+
 .
 <img width="982" height="375" alt="image" src="https://github.com/user-attachments/assets/143859cc-be66-4584-8e92-21677dbc69cd" />
 
